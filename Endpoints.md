@@ -15,6 +15,8 @@ Returns:
 
 - OK (200): List of [full movie objects](#full-movie-model)
 
+---
+
 ### `GET - /movies/names`
 
 Parameters:
@@ -26,6 +28,8 @@ Parameters:
 Returns:
 
 - OK (200): List of [simple movie objects](#simple-movie-model)
+
+---
 
 ### `GET - /movies/recommend`
 Given a movie title, it retrieves a list of recommended movies that you might like.
